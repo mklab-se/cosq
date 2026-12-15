@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- Ailloy 5.0.1. `cosq ai config` asks plain questions, one line at a time, instead of opening a
+  full-screen dashboard
+
 ## [1.4.0] - 2026-10-08
 
 ### Changed

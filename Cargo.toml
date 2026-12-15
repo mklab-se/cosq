@@ -71,4 +71,4 @@ reedline = "0.52"
 regex = "1.13"
 
 # AI
-ailloy = { version = "3.0", default-features = false, features = ["config-tui"] }
+ailloy = { version = "5.0.1", default-features = false, features = ["config-tui"] }
