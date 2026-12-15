@@ -17,7 +17,8 @@
 </p>
 
 <p align="center">
-  <strong>cosq 1.3</strong> is here: built on ailloy 3.0, so it shares one AI config with tools that use the new eval capability and TypeSafe provider, plus a dependency refresh.<br>
+  <strong>cosq 1.5</strong> is here: <code>cosq ai config</code> asks plain questions, one line at a
+  time, instead of opening a full-screen dashboard. Built on Ailloy 5.0.<br>
   <a href="CHANGELOG.md"><strong>What's new</strong></a>
 </p>
 
